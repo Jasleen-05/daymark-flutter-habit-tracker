@@ -1,0 +1,20 @@
+{
+  "world": "pocket practice register",
+  "mode": "operate",
+  "buildPath": "code",
+  "colors": {
+    "primary": "#315E4F",
+    "surface": "#F5F6F1",
+    "surfaceContainer": "#E9EEE7",
+    "ink": "#1A2924",
+    "secondary": "#9A5D2D",
+    "tertiary": "#4D7184",
+    "outline": "#6B766F",
+    "darkSurface": "#111A16",
+    "darkPrimary": "#A9D0B8"
+  },
+  "spacing": [8, 12, 16, 24, 32],
+  "radii": [12, 16],
+  "elevation": "Material 3 tonal surfaces; no decorative shadows",
+  "typography": "Material 3 roles with Android system sans-serif"
+}
