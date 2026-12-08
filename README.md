@@ -55,9 +55,3 @@ test/
   features/habits/             Model and view-model tests
   support/                     In-memory repository for tests
 ```
-
-## Resume bullet draft
-
-Built **Daymark**, a responsive Flutter habit tracker with date-based check-ins, streak calculations, weekly insights, local persistence, and unit/widget test coverage using a simple model–repository–view-model structure.
-
-Be ready to explain how the repository and `ChangeNotifier` keep storage and UI concerns separate.
